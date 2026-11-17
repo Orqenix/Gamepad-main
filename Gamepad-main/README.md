@@ -63,7 +63,7 @@ It uses a local network to transmit controller inputs and supports rumble feedba
 
 [@Orqenix] https://github.com/ptej78345-dotcom
 
-Copyright © 2026 Nirav Mahida. All Rights Reserved.
+Copyright © 2026 Nirav Mahida and Tej Patel. All Rights Reserved.
 
 This project and its original source code, design, documentation, and assets are protected by copyright.
 
@@ -75,7 +75,7 @@ For permission or inquiries, contact the original developer.
 
 <div align="center">
 
-**Developed by [Nirav Mahida](https://github.com/TombStone88)**
+**Developed by [Nirav Mahida](https://github.com/TombStone88)** and [Tej Patel](https://github.com/Orqenix)
 
 <a href="https://github.com/TombStone88">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
