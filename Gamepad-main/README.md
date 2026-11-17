@@ -58,8 +58,10 @@ It uses a local network to transmit controller inputs and supports rumble feedba
 
 ## Copyright & Ownership
 
-**Original Developer:** Nirav Mahida  
+**Original Developer:** Nirav Mahida  and Tej Patel
 **GitHub:** [@TombStone88](https://github.com/TombStone88)
+
+[@Orqenix] https://github.com/ptej78345-dotcom
 
 Copyright © 2026 Nirav Mahida. All Rights Reserved.
 
