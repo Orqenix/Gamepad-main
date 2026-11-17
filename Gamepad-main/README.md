@@ -77,6 +77,13 @@ For permission or inquiries, contact the original developer.
 
 **Developed by [Nirav Mahida](https://github.com/TombStone88)** and [Tej Patel](https://github.com/Orqenix)
 
+<a href="https://github.com/Orqenix">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<a href="https://www.linkedin.com/in/tej-patel-1a65a42b7/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+</a>
 <a href="https://github.com/TombStone88">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </a>
